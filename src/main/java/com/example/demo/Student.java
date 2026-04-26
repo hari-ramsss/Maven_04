@@ -43,7 +43,7 @@ public class Student {
         return "Student{" +
                 "id=" + id +
                 ", nameee='" + name + '\'' +
-                ", email='" + email + '\'' +
+                ", emaill='" + email + '\'' +
                 '}';
     }
 }
